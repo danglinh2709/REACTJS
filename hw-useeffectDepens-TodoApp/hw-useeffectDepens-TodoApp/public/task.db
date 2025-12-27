@@ -1,0 +1,12 @@
+[
+  { "id": 1, "title": "Học React cơ bản", "completed": false },
+  { "id": 2, "title": "Làm bài tập C++", "completed": true },
+  { "id": 3, "title": "Tập thể dục buổi sáng", "completed": false },
+  { "id": 4, "title": "Đọc sách Software Engineering", "completed": false },
+  { "id": 5, "title": "Học tiếng Anh", "completed": true },
+  { "id": 6, "title": "Dọn dẹp phòng", "completed": true },
+  { "id": 7, "title": "Làm project quản lý sản phẩm", "completed": false },
+  { "id": 8, "title": "Ôn tập cấu trúc dữ liệu", "completed": false },
+  { "id": 9, "title": "Đi mua đồ ăn", "completed": true },
+  { "id": 10, "title": "Viết báo cáo Cloud Computing", "completed": false }
+]

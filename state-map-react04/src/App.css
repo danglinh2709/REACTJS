@@ -1,0 +1,36 @@
+body {
+  background: linear-gradient(to right, rgb(219, 14, 219), rgb(224, 135, 218));
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+.box-parent {
+  background: rgb(16, 15, 55);
+  border-radius: 15px;
+  padding: 20px 5px;
+  margin-top: 200px;
+  max-width: 100%;
+  box-shadow: 5px 5px 25px rgba(0, 0, 0, 0.3);
+}
+h2 {
+  padding: 0 20px;
+  text-align: center;
+  color: antiquewhite;
+}
+.box-chilrent {
+  padding: 0px 10px;
+}
+li {
+  background: rgb(116, 37, 206);
+  text-align: center;
+  padding: 5px;
+  margin: 10px;
+  border-radius: 5px;
+}
+li:hover {
+  transform: scale(1.06);
+  cursor: pointer;
+  background: rgb(200, 22, 200);
+  transition: transform 0.5s ease-in-out, background 0.3s;
+}
